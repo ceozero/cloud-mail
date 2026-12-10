@@ -1,7 +1,7 @@
 name: 同步上游 cloud-mail
 
 on:
-  # 每天北京时间 11:17 执行一次（UTC 03:17）。
+  # 每天北京时间 08:00 执行一次（UTC 00:00），GitHub 定时任务可能有延迟。
   schedule:
     - cron: '0 0 * * *'
   # 允许在 Actions 页面随时手动执行。
